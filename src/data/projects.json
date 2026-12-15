@@ -30,22 +30,22 @@
         "links": [
             {
                 "label": "Source",
-                "url": "https://github.com/Hogwai/LinkedinSponsorBlock",
+                "url": "https://github.com/Hogwai/FeedSponsorBlock",
                 "type": "github"
             },
             {
                 "label": "Firefox",
-                "url": "https://addons.mozilla.org/en-US/firefox/addon/linkedin-sponsor-block/",
+                "url": "https://addons.mozilla.org/en-US/firefox/addon/feed-sponsor-block/",
                 "type": "firefox"
             },
             {
                 "label": "Chrome",
-                "url": "https://chromewebstore.google.com/detail/linkedin-sponsor-block/dmgglmnbmokkdocpamjkcgjfjceoocbh",
+                "url": "https://chromewebstore.google.com/detail/feed-sponsor-block/afekjaafgjmmcjgioplonjgpgkjnleeo",
                 "type": "chrome"
             },
             {
                 "label": "Userscript",
-                "url": "https://greasyfork.org/en/scripts/546877-linkedin-sponsor-block",
+                "url": "https://greasyfork.org/fr/scripts/546877-feed-sponsor-block",
                 "type": "userscript"
             }
         ]
