@@ -66,11 +66,7 @@ export default defineConfig({
       theme: "default",
       autoTheme: false,
     }),
-    react({
-      babel: {
-        plugins: ["babel-plugin-react-compiler"],
-      },
-    }),
+    react({ compiler: true }),
     mdx(),
     sitemap({
       i18n: {
