@@ -23,10 +23,10 @@
         ]
     },
     {
-        "title": "Linkedin Sponsor Block",
+        "title": "Feed Sponsor Block",
         "description": "Extension that hides promoted content on Linkedin. Also available as an userscript",
         "description_fr": "Extension qui masque le contenu sponsorisé sur Linkedin. Également disponible en userscript",
-        "technologies": ["JavaScript", "HTML"],
+        "technologies": ["JavaScript", "HTML", "CSS"],
         "links": [
             {
                 "label": "Source",
